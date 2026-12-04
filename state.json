@@ -99,6 +99,10 @@
    "status": "done",
    "type": "guest_podcast"
   },
+  "1vxydLTLhqM": {
+   "date": "2026-12-04",
+   "status": "one_line"
+  },
   "1ziz22KHyC4": {
    "date": "2026-09-09",
    "status": "seeded"
@@ -211,6 +215,10 @@
    "status": "done",
    "type": "guest_podcast"
   },
+  "5rQsbkUIDbM": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
+  },
   "5wNmprpBt3A": {
    "date": "2026-11-18",
    "status": "short_skipped"
@@ -268,6 +276,10 @@
   "7NkTIRyuVN0": {
    "date": "2026-11-14",
    "status": "seeded"
+  },
+  "7PBC4hbHh5c": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
   },
   "7jAPwT6_6cA": {
    "date": "2026-11-14",
@@ -343,6 +355,10 @@
   "ANzXBHShPVg": {
    "date": "2026-11-05",
    "status": "seeded"
+  },
+  "AcFm_Ib8CAU": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
   },
   "AfL4rxKZ_NM": {
    "date": "2026-11-15",
@@ -451,6 +467,10 @@
    "date": "2026-09-02",
    "status": "seeded"
   },
+  "FMmKrNaSNYc": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
+  },
   "FOly5mSQlc4": {
    "date": "2026-11-15",
    "status": "done",
@@ -500,6 +520,11 @@
    "date": "2026-11-23",
    "status": "short_skipped"
   },
+  "HudE6HdlGnE": {
+   "date": "2026-12-04",
+   "status": "done",
+   "type": "event_coverage"
+  },
   "I4bVtaYjbEY": {
    "date": "2026-11-09",
    "status": "seeded"
@@ -518,6 +543,10 @@
   },
   "ILNXHil-LTc": {
    "date": "2026-11-24",
+   "status": "short_skipped"
+  },
+  "IfTZjLnfDSY": {
+   "date": "2026-12-04",
    "status": "short_skipped"
   },
   "IjpuvLm3dGE": {
@@ -741,6 +770,11 @@
    "status": "done",
    "type": "market_outlook"
   },
+  "Tj4hw9N2vec": {
+   "date": "2026-12-04",
+   "status": "done",
+   "type": "event_coverage"
+  },
   "TnCpltH2ppc": {
    "date": "2026-11-11",
    "status": "seeded"
@@ -762,6 +796,10 @@
    "status": "done",
    "type": "guest_podcast"
   },
+  "VjFqkOTl9-M": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
+  },
   "Vn66tSkXstQ": {
    "date": "2026-11-25",
    "status": "short_skipped"
@@ -778,6 +816,10 @@
   "WGc49i6zITc": {
    "date": "2026-11-14",
    "status": "one_line"
+  },
+  "Wdnu8WwwVTk": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
   },
   "Wk_BJOiCQ9M": {
    "date": "2026-11-14",
@@ -832,6 +874,10 @@
   "Y1tztrLx5uc": {
    "date": "2026-09-27",
    "status": "seeded"
+  },
+  "YCFFylEhXGA": {
+   "date": "2026-12-04",
+   "status": "short_skipped"
   },
   "YFXcRVJIkSc": {
    "date": "2026-11-14",
@@ -1316,6 +1362,11 @@
    "date": "2026-11-29",
    "status": "one_line"
   },
+  "uKoKlX7bQyg": {
+   "date": "2026-12-04",
+   "status": "done",
+   "type": "guest_podcast"
+  },
   "udBkh-N_-Oo": {
    "date": "2026-10-26",
    "status": "seeded"
@@ -1415,6 +1466,11 @@
    "date": "2026-11-28",
    "status": "done",
    "type": "guest_podcast"
+  },
+  "ypk_id3Lt7s": {
+   "date": "2026-12-04",
+   "status": "done",
+   "type": "market_outlook"
   },
   "yvCdbOgUYxQ": {
    "date": "2026-11-17",
