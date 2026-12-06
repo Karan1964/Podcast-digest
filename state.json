@@ -231,6 +231,11 @@
    "date": "2026-11-04",
    "status": "seeded"
   },
+  "64OuyN5Rgxw": {
+   "date": "2026-12-06",
+   "status": "done",
+   "type": "market_outlook"
+  },
   "65Al3FriQS8": {
    "date": "2026-12-05",
    "status": "short_skipped"
@@ -447,6 +452,11 @@
    "status": "done",
    "type": "guest_podcast"
   },
+  "DwiGPNcLV7U": {
+   "date": "2026-12-06",
+   "status": "done",
+   "type": "event_coverage"
+  },
   "DxarLsNZ33s": {
    "date": "2026-11-14",
    "status": "seeded"
@@ -552,6 +562,11 @@
   "ILNXHil-LTc": {
    "date": "2026-11-24",
    "status": "short_skipped"
+  },
+  "INwal-EQt4I": {
+   "date": "2026-12-06",
+   "status": "done",
+   "type": "guest_podcast"
   },
   "IfTZjLnfDSY": {
    "date": "2026-12-04",
@@ -962,6 +977,10 @@
    "date": "2026-11-14",
    "status": "seeded"
   },
+  "_2R-CPyqI_Y": {
+   "date": "2026-12-06",
+   "status": "short_skipped"
+  },
   "_P7_fQ-ErYc": {
    "date": "2026-08-18",
    "status": "seeded"
@@ -1166,8 +1185,16 @@
    "date": "2026-11-07",
    "status": "seeded"
   },
+  "jOFx_wy-LVA": {
+   "date": "2026-12-06",
+   "status": "short_skipped"
+  },
   "jUrcz9y1UlQ": {
    "date": "2026-11-22",
+   "status": "short_skipped"
+  },
+  "jrCz0bva2OI": {
+   "date": "2026-12-06",
    "status": "short_skipped"
   },
   "jzS1BVxs__o": {
@@ -1237,6 +1264,11 @@
   "ld9PIIJ6UuA": {
    "date": "2026-11-28",
    "status": "short_skipped"
+  },
+  "lk23uKN4dlI": {
+   "date": "2026-12-06",
+   "status": "done",
+   "type": "guest_podcast"
   },
   "ltCsXrW6fO8": {
    "date": "2026-11-29",
@@ -1402,6 +1434,10 @@
    "date": "2026-09-27",
    "status": "seeded"
   },
+  "sLkqS3zwL34": {
+   "date": "2026-12-06",
+   "status": "short_skipped"
+  },
   "sdG9b3Xue-k": {
    "date": "2026-08-30",
    "status": "seeded"
@@ -1420,6 +1456,14 @@
   },
   "tLh66jLeDOY": {
    "date": "2026-11-25",
+   "status": "short_skipped"
+  },
+  "tQIcsx85lLY": {
+   "date": "2026-12-06",
+   "status": "short_skipped"
+  },
+  "tY36tXKWwB4": {
+   "date": "2026-12-06",
    "status": "short_skipped"
   },
   "taVNHqBnOug": {
@@ -1528,6 +1572,10 @@
   "xxi5qssb8hs": {
    "date": "2026-10-30",
    "status": "seeded"
+  },
+  "y0QcLA8XzwU": {
+   "date": "2026-12-06",
+   "status": "short_skipped"
   },
   "y7pwGVQEiKc": {
    "date": "2026-09-24",
