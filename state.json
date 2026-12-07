@@ -1,5 +1,8 @@
 {
- "attempts": {},
+ "attempts": {
+  "GB9rg0Kgvpc": 1,
+  "K9HCVi5MBZY": 1
+ },
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
   "anantladhaofficial": "UCWHCXSKASuSzao_pplQ7SPw",
@@ -27,7 +30,24 @@
   "thebroadview"
  ],
  "initialised": true,
- "pending": {},
+ "pending": {
+  "GB9rg0Kgvpc": {
+   "channel_name": "Akshat Shrivastava",
+   "description": "\ud83d\udc49 I write about Global Insights and wealth building opportunities for NRIs:\nhttps://wisdomhatch.substack.com/\n________________\n\ud83d\udc49 Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): https://wisdomhatch.com/courses/global-investing-community/\n________________\n\ud83d\udc49 I use Vested to invest in US Stocks. EXCLUSIVE $10 bonus on 1st Deposit if you sign up using this link:\nhttps://vested.app.link/akshat\n\n[DISCLAIMER: US Securities on Vested are offered through VF Securities Inc.. This post is in partnership with and sponsored by Vested. Creator may also hold shares in Vested]\n________________\n\ud83d\udc49 Get daily stock market updates: (only at 179/month):\nhttps://www.youtube.com/channel/UCqW8jxh4tH1Z1sWPbkGWL4g/join\n______________\nProfessor Damodar sold his NVIDIA holdings - which costed him a lot.\n\nDoes it mean his strategy was wrong?\nWhat should retail investors learn from him?\n\nI talk about stock investing strategy in this video. Watch till the end :)\n\nPLEASE NOTE: THIS IS NOT AN INVESTMENT ADVICE. PLEASE DO YOUR OWN DUE DILIGENCE\n****\nLinkedin\u25bahttps://www.linkedin.com/in/akshatshrivastavainsead/\nTwitter\u25bahttps://twitter.com/Akshat_World\nInstagram\u25ba https://www.instagram.com/akshat.world/\n***********************\nAttributions:\nStock videos from Pixabay and Pexels\nLogos: Wikipedia Commons",
+   "handle": "akshatzayn",
+   "id": "GB9rg0Kgvpc",
+   "published": "2026-12-06T16:13:09+00:00",
+   "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava"
+  },
+  "K9HCVi5MBZY": {
+   "channel_name": "Groww",
+   "description": "At Groww Next 2026, Lalit Keshre, Co-founder and CEO of Groww, shares the story of building Groww, from a simple mutual fund investment platform in 2016 to serving 2.4 crore active customers in 2026, with \u20b93.95 lakh crore in customer wealth on the platform. He reflects on Groww's journey, key milestones, customer-first approach, and the importance of simplicity and customer feedback in building financial products. He also discusses the evolution of Groww across stocks, mutual funds, bonds, US stocks, and AI-powered financial tools, offering insights into Groww's growth and its vision for the future of investing in India.\n\nAbout Groww: \nGroww is India\u2019s Best Investment App and the Largest Stock Broker.\n\nFind us here:\nAndroid app: https://app.groww.in/v3cO/f9o4prne\niOS app: https://app.groww.in/v3cO/tu0yrc3e\nWebsite: https://groww.in/\n\nFollow us here on other channels:\n\n\ud83d\udd14 Mutual Funds at Groww: https://www.youtube.com/@MutualFundsWithGroww\n\ud83d\udd14 Trading with Groww: https://youtube.com/c/TradingwithGroww\n\ud83d\udd14 Groww Kannada: https://www.youtube.com/@GrowwKannada\n\ud83d\udd14 Groww Tamil: https://www.youtube.com/@GrowwTamil\n\ud83d\udd14 Groww Telugu: https://www.youtube.com/@GrowwTelugu\n\ud83d\udd14 Groww Malayalam: https://www.youtube.com/@GrowwMalayalam\n\ud83d\udd14 Get to Know Groww: https://www.youtube.com/@Gettoknowgroww\n\ud83d\udd14 Ipo review by Groww: https://www.youtube.com/@iporeviewbygroww\n\ud83d\udd14 Money Talks by Groww: https://youtube.com/@moneytalksbygroww\n\ud83d\udd14 Thrive by Groww: https://youtube.com/@ThrivebyGroww\n\ud83d\udd14 How they made it by Groww: https://youtube.com/@Howtheymadeitbygroww\n\nFollow us on:\nFacebook: https://www.facebook.com/growwapp/\nTwitter: https://twitter.com/_groww\nInstagram: https://www.instagram.com/groww_official\nLinkedIn: https://in.linkedin.com/company/groww.in\nTelegram: https://t.me/GrowwHQ\n\nInvestment in securities market are subject to market risks, read all the related documents carefully before investing.\n\nIf you have any concerns with respect to Groww, please feel free to write to us at support@groww.in or ",
+   "handle": "groww",
+   "id": "K9HCVi5MBZY",
+   "published": "2026-12-06T14:00:10+00:00",
+   "title": "Lalit Keshre on the Evolution of Groww | Groww Next 2026"
+  }
+ },
  "processed": {
   "-7kAixdHbc4": {
    "date": "2026-11-04",
@@ -49,6 +69,10 @@
    "date": "2026-11-14",
    "status": "done",
    "type": "ipo_analysis"
+  },
+  "-S_4UEvSj4o": {
+   "date": "2026-12-07",
+   "status": "short_skipped"
   },
   "-j0qMBxB_wo": {
    "date": "2026-11-07",
@@ -383,6 +407,10 @@
    "status": "done",
    "type": "stock_analysis"
   },
+  "AqsJWIvq-ys": {
+   "date": "2026-12-07",
+   "status": "short_skipped"
+  },
   "Aw1s44F5Jw4": {
    "date": "2026-12-01",
    "status": "short_skipped"
@@ -543,6 +571,10 @@
    "status": "done",
    "type": "event_coverage"
   },
+  "Hwow3Pyx_Ys": {
+   "date": "2026-12-07",
+   "status": "short_skipped"
+  },
   "I4bVtaYjbEY": {
    "date": "2026-11-09",
    "status": "seeded"
@@ -574,6 +606,10 @@
   },
   "IjpuvLm3dGE": {
    "date": "2026-11-19",
+   "status": "short_skipped"
+  },
+  "It7oEejEaj4": {
+   "date": "2026-12-07",
    "status": "short_skipped"
   },
   "IygV_nfFL5w": {
@@ -669,6 +705,11 @@
   "Neuq15PcID4": {
    "date": "2026-11-28",
    "status": "short_skipped"
+  },
+  "Nfo3OA28sb0": {
+   "date": "2026-12-07",
+   "status": "done",
+   "type": "ipo_analysis"
   },
   "NhDGhnL5ofs": {
    "date": "2026-11-07",
@@ -936,6 +977,10 @@
    "date": "2026-11-14",
    "status": "short_skipped"
   },
+  "YOmby_CXhqg": {
+   "date": "2026-12-07",
+   "status": "short_skipped"
+  },
   "YYqDaTCxcfU": {
    "date": "2026-11-23",
    "status": "short_skipped"
@@ -989,6 +1034,10 @@
    "date": "2026-11-27",
    "status": "done",
    "type": "guest_podcast"
+  },
+  "_mveLHGCaeE": {
+   "date": "2026-12-07",
+   "status": "short_skipped"
   },
   "_vl7SCxAXXs": {
    "date": "2026-11-25",
@@ -1050,6 +1099,10 @@
   },
   "dPGeFNXt2Og": {
    "date": "2026-11-14",
+   "status": "short_skipped"
+  },
+  "dnwKBXSo8Ak": {
+   "date": "2026-12-07",
    "status": "short_skipped"
   },
   "eVWKPDRm8Zk": {
@@ -1335,6 +1388,11 @@
    "status": "done",
    "type": "stock_analysis"
   },
+  "ooSGi7PN5gQ": {
+   "date": "2026-12-07",
+   "status": "done",
+   "type": "ipo_analysis"
+  },
   "oq5odXfokrM": {
    "date": "2026-11-14",
    "status": "done",
@@ -1533,6 +1591,10 @@
    "date": "2026-11-14",
    "status": "short_skipped"
   },
+  "wax-8Khs3Qw": {
+   "date": "2026-12-07",
+   "status": "short_skipped"
+  },
   "x3PEhoWVDPY": {
    "date": "2026-09-11",
    "status": "seeded"
@@ -1599,6 +1661,11 @@
   "yvCdbOgUYxQ": {
    "date": "2026-11-17",
    "status": "short_skipped"
+  },
+  "yz7hedHrgeo": {
+   "date": "2026-12-07",
+   "status": "done",
+   "type": "guest_podcast"
   },
   "z0cfRhC58K4": {
    "date": "2026-10-26",
