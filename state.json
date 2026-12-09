@@ -1,8 +1,7 @@
 {
  "attempts": {
   "44ihtPA5nYk": 1,
-  "GB9rg0Kgvpc": 2,
-  "jRj_toi477k": 1
+  "jRj_toi477k": 2
  },
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
@@ -39,14 +38,6 @@
    "id": "44ihtPA5nYk",
    "published": "2026-12-08T12:15:32+00:00",
    "title": "FED Interest rate outcome - are you ready?"
-  },
-  "GB9rg0Kgvpc": {
-   "channel_name": "Akshat Shrivastava",
-   "description": "\ud83d\udc49 I write about Global Insights and wealth building opportunities for NRIs:\nhttps://wisdomhatch.substack.com/\n________________\n\ud83d\udc49 Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): https://wisdomhatch.com/courses/global-investing-community/\n________________\n\ud83d\udc49 I use Vested to invest in US Stocks. EXCLUSIVE $10 bonus on 1st Deposit if you sign up using this link:\nhttps://vested.app.link/akshat\n\n[DISCLAIMER: US Securities on Vested are offered through VF Securities Inc.. This post is in partnership with and sponsored by Vested. Creator may also hold shares in Vested]\n________________\n\ud83d\udc49 Get daily stock market updates: (only at 179/month):\nhttps://www.youtube.com/channel/UCqW8jxh4tH1Z1sWPbkGWL4g/join\n______________\nProfessor Damodar sold his NVIDIA holdings - which costed him a lot.\n\nDoes it mean his strategy was wrong?\nWhat should retail investors learn from him?\n\nI talk about stock investing strategy in this video. Watch till the end :)\n\nPLEASE NOTE: THIS IS NOT AN INVESTMENT ADVICE. PLEASE DO YOUR OWN DUE DILIGENCE\n****\nLinkedin\u25bahttps://www.linkedin.com/in/akshatshrivastavainsead/\nTwitter\u25bahttps://twitter.com/Akshat_World\nInstagram\u25ba https://www.instagram.com/akshat.world/\n***********************\nAttributions:\nStock videos from Pixabay and Pexels\nLogos: Wikipedia Commons",
-   "handle": "akshatzayn",
-   "id": "GB9rg0Kgvpc",
-   "published": "2026-12-06T16:13:09+00:00",
-   "title": "We are moving to a world of 0 Recessions. Buy every dip you can! | Akshat Shrivastava"
   },
   "jRj_toi477k": {
    "channel_name": "The Broadview",
@@ -276,6 +267,10 @@
    "date": "2026-11-04",
    "status": "seeded"
   },
+  "61WgtWvnlJ8": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
+  },
   "64OuyN5Rgxw": {
    "date": "2026-12-06",
    "status": "done",
@@ -376,6 +371,10 @@
   "8kpI6luu3TI": {
    "date": "2026-11-09",
    "status": "seeded"
+  },
+  "8pmr-HOabDE": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
   },
   "8rTB1Ey-gMQ": {
    "date": "2026-11-09",
@@ -484,6 +483,10 @@
    "date": "2026-10-22",
    "status": "seeded"
   },
+  "DBi3N7vc-II": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
+  },
   "DFWiTr6lNVc": {
    "date": "2026-11-21",
    "status": "short_skipped"
@@ -550,6 +553,10 @@
   "FlsHheTuuiM": {
    "date": "2026-11-14",
    "status": "short_skipped"
+  },
+  "GB9rg0Kgvpc": {
+   "date": "2026-12-09",
+   "status": "failed"
   },
   "GEallETsJB0": {
    "date": "2026-11-03",
@@ -646,6 +653,10 @@
    "date": "2026-11-03",
    "status": "seeded"
   },
+  "J9L_GxESeZE": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
+  },
   "JRmZyBsPNg8": {
    "date": "2026-11-10",
    "status": "seeded"
@@ -731,6 +742,14 @@
   "MyPtbjERESM": {
    "date": "2026-11-06",
    "status": "seeded"
+  },
+  "N5gAHKV3HOM": {
+   "date": "2026-12-09",
+   "status": "one_line"
+  },
+  "NXpepciF5-A": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
   },
   "Neuq15PcID4": {
    "date": "2026-11-28",
@@ -1176,6 +1195,10 @@
    "status": "done",
    "type": "guest_podcast"
   },
+  "fAztYV2wgKE": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
+  },
   "fEVepI_i4xw": {
    "date": "2026-11-29",
    "status": "short_skipped"
@@ -1613,6 +1636,10 @@
    "status": "done",
    "type": "stock_analysis"
   },
+  "unmmhQ4AeGU": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
+  },
   "v14zCEeTi0E": {
    "date": "2026-11-24",
    "status": "short_skipped"
@@ -1696,6 +1723,10 @@
   "y7pwGVQEiKc": {
    "date": "2026-09-24",
    "status": "seeded"
+  },
+  "yG3wf-rqLEI": {
+   "date": "2026-12-09",
+   "status": "short_skipped"
   },
   "yQ-8vSZiZrQ": {
    "date": "2026-12-08",
