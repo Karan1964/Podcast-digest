@@ -27,7 +27,7 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional
 
@@ -66,7 +66,13 @@ DAILY_VIDEO_BUDGET = 7 * 3600      # free tier allows 8h of YouTube a day
 MAX_VIDEOS_PER_RUN = 15
 MIN_SECONDS = 180                  # anything shorter is treated as a Short
 FIRST_RUN_LOOKBACK_HOURS = 48      # on the very first run, only look back 2 days
-MAX_ATTEMPTS = 3                   # give up on a video after this many failures
+MAX_ATTEMPTS = 3                   # give up on a video after this many real failures
+# Gemini "503 overloaded" is Google's side, not the video's: it never counts
+# toward MAX_ATTEMPTS. After this many videos in a row hit it, the run stops
+# and the rest wait for the next run (saves Actions minutes).
+BUSY_STOP_AFTER = 2
+BUSY_GIVE_UP_DAYS = 10             # drop a video only if it stays stuck this long
+SERVER_RETRY_WAITS = (45, 120)     # waits before 2nd and 3rd try on a 503
 TG_LIMIT = 3900                    # Telegram hard limit is 4096 chars
 
 UA = {
@@ -196,6 +202,10 @@ class EndOfVideo(Exception):
     pass
 
 
+class ServiceBusy(Exception):
+    """Every model answered 503/500 (Gemini overloaded) - not the video's fault."""
+
+
 _client: Optional[genai.Client] = None
 _dead_models: set[str] = set()
 CALLS = {"smart": 0, "lite": 0}
@@ -229,12 +239,13 @@ def call_gemini(chain: list[str], contents, config: types.GenerateContentConfig,
     every model in the chain is out of daily quota. With end_probe, an HTTP 400
     means the requested video segment is past the end of the video."""
     last_err: Optional[Exception] = None
+    only_busy = True  # every failure so far was a 5xx overload
     for model in chain:
         model = model.strip()
         if not model or model in _dead_models:
             continue
         cfg = config
-        for attempt in range(3):
+        for attempt in range(len(SERVER_RETRY_WAITS) + 1):
             try:
                 resp = client().models.generate_content(
                     model=model, contents=contents, config=cfg)
@@ -243,6 +254,8 @@ def call_gemini(chain: list[str], contents, config: types.GenerateContentConfig,
             except genai_errors.ClientError as e:
                 last_err = e
                 code = getattr(e, "code", None)
+                if not (code == 429 and _is_daily_quota(e)):
+                    only_busy = False
                 if code == 429 and _is_daily_quota(e):
                     QUOTA_HITS.append(f"{model}: {_quota_name(e)}")
                     log(f"{model}: daily quota used up ({_quota_name(e)}), moving on")
@@ -268,13 +281,16 @@ def call_gemini(chain: list[str], contents, config: types.GenerateContentConfig,
                 raise
             except genai_errors.ServerError as e:
                 last_err = e
-                if attempt >= 1:  # retried once already; failed calls still use quota
+                if attempt >= len(SERVER_RETRY_WAITS):
                     log(f"{model}: server error again ({str(e)[:150]}), trying next model")
                     break
-                log(f"{model}: server error ({str(e)[:150]}), retrying in 30s")
-                time.sleep(30)
+                wait = SERVER_RETRY_WAITS[attempt]
+                log(f"{model}: server error ({str(e)[:150]}), retrying in {wait}s")
+                time.sleep(wait)
     if all(m.strip() in _dead_models for m in chain if m.strip()):
         raise QuotaExhausted(kind)
+    if only_busy and isinstance(last_err, genai_errors.ServerError):
+        raise ServiceBusy(f"all {kind} models overloaded (Gemini 503)")
     raise RuntimeError(f"all {kind} models failed: {type(last_err).__name__}: {str(last_err)[:200]}")
 
 
@@ -607,6 +623,7 @@ def ask_digest(chain: list[str], prompt: str, kind: str) -> Digest:
         response_mime_type="application/json", temperature=0.2,
         max_output_tokens=32768, thinking_config=_thinking_low())
     all_quota = True
+    all_busy = True
     last: Optional[Exception] = None
     for model in chain:
         if model.strip() in _dead_models:
@@ -616,12 +633,20 @@ def ask_digest(chain: list[str], prompt: str, kind: str) -> Digest:
             return parse_digest(resp.text)
         except QuotaExhausted:
             continue
+        except ServiceBusy as e:
+            all_quota = False
+            last = e
+            log(f"  {model}: overloaded (503)")
+            continue
         except Exception as e:  # noqa: BLE001
             all_quota = False
+            all_busy = False
             last = e
             log(f"  {model}: no usable digest ({type(e).__name__}: {str(e)[:150]})")
     if all_quota and last is None:
         raise QuotaExhausted(kind)
+    if all_busy and isinstance(last, ServiceBusy):
+        raise ServiceBusy(f"all {kind} models overloaded (Gemini 503)")
     raise RuntimeError(f"no model produced a digest: {type(last).__name__}: {str(last)[:200]}")
 
 
@@ -990,6 +1015,8 @@ def main() -> int:
     budget = DAILY_VIDEO_BUDGET
     done, queued, failed, check_added = 0, 0, [], 0
     quota_out = False
+    busy_streak = 0
+    busy_out = False
     reasons: list[tuple[dict, str]] = []
     pending = state.setdefault("pending", {})
 
@@ -999,10 +1026,11 @@ def main() -> int:
 
     for v in full:
         secs = v["seconds"] or 3600  # unknown length: budget 1h; transcribe() finds the end
-        if quota_out or done >= MAX_VIDEOS_PER_RUN or secs > budget:
+        if quota_out or busy_out or done >= MAX_VIDEOS_PER_RUN or secs > budget:
             queued += 1
             queue(v)
             why = ("Gemini daily quota" if quota_out else
+                   "Gemini overloaded, run paused" if busy_out else
                    "max videos per run" if done >= MAX_VIDEOS_PER_RUN else
                    f"7h video budget ({fmt_ts(budget)} left, video {fmt_ts(secs)})")
             reasons.append((v, why))
@@ -1024,12 +1052,34 @@ def main() -> int:
             pending.pop(v["id"], None)
             budget -= secs
             done += 1
+            busy_streak = 0
         except QuotaExhausted:
             log("Gemini daily quota reached; remaining videos wait for tomorrow")
             quota_out = True
             queued += 1
             queue(v)
             reasons.append((v, "Gemini daily quota"))
+        except ServiceBusy:
+            busy_streak += 1
+            first = pending.get(v["id"], {}).get("busy_since", today)
+            try:
+                stuck_days = (date.fromisoformat(today) - date.fromisoformat(first)).days
+            except ValueError:
+                stuck_days = 0
+            if stuck_days >= BUSY_GIVE_UP_DAYS:
+                processed[v["id"]] = {"date": today, "status": "failed"}
+                attempts.pop(v["id"], None)
+                pending.pop(v["id"], None)
+                failed.append(v)
+            else:
+                queued += 1
+                queue(v)
+                pending[v["id"]]["busy_since"] = first
+                reasons.append((v, "Gemini overloaded (503), not counted as a failed try"))
+            log(f"  Gemini overloaded (503) - not counted as a failed try; streak {busy_streak}")
+            if busy_streak >= BUSY_STOP_AFTER:
+                log("Gemini overloaded on consecutive videos; pausing the rest until next run")
+                busy_out = True
         except Exception as e:  # noqa: BLE001
             n = attempts.get(v["id"], 0) + 1
             attempts[v["id"]] = n
@@ -1047,6 +1097,12 @@ def main() -> int:
 
     # Run note only when something needs your attention
     notes = []
+    busy = [v for v, why in reasons if why.startswith("Gemini overloaded")]
+    if busy:
+        notes.append(f"Gemini was overloaded (503, Google's side) - {len(busy)} video(s) kept in the "
+                     "queue for the next run, not counted as failed tries: "
+                     + "; ".join(esc(v["title"][:60]) for v in busy))
+    reasons = [(v, why) for v, why in reasons if not why.startswith("Gemini overloaded")]
     for v, why in reasons:
         notes.append(f'Queued for next run: <a href="https://youtu.be/{v["id"]}">{esc(v["title"])}</a> '
                      f"({esc(v['channel_name'])}) - {esc(why)}")

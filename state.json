@@ -1,14 +1,5 @@
 {
- "attempts": {
-  "44ihtPA5nYk": 2,
-  "BHjXg6VUL5w": 1,
-  "DC5yOSFDxZk": 1,
-  "LjzksoOvUt0": 1,
-  "QhMyB21Shmg": 1,
-  "S5FolsAjY4o": 1,
-  "X3g0JGs_YsY": 1,
-  "c51dxgTXfXs": 1
- },
+ "attempts": {},
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
   "anantladhaofficial": "UCWHCXSKASuSzao_pplQ7SPw",
@@ -619,10 +610,6 @@
   "FlsHheTuuiM": {
    "date": "2026-11-14",
    "status": "short_skipped"
-  },
-  "GB9rg0Kgvpc": {
-   "date": "2026-12-09",
-   "status": "failed"
   },
   "GEallETsJB0": {
    "date": "2026-11-03",
@@ -1398,10 +1385,6 @@
   "jOFx_wy-LVA": {
    "date": "2026-12-06",
    "status": "short_skipped"
-  },
-  "jRj_toi477k": {
-   "date": "2026-12-10",
-   "status": "failed"
   },
   "jUrcz9y1UlQ": {
    "date": "2026-11-22",
