@@ -1,5 +1,7 @@
 {
- "attempts": {},
+ "attempts": {
+  "pU9L9LXgkdo": 1
+ },
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
   "anantladhaofficial": "UCWHCXSKASuSzao_pplQ7SPw",
@@ -27,7 +29,16 @@
   "thebroadview"
  ],
  "initialised": true,
- "pending": {},
+ "pending": {
+  "pU9L9LXgkdo": {
+   "channel_name": "Akshat Shrivastava",
+   "description": "\ud83d\udc49 I write about Global Insights and wealth building opportunities for NRIs:\nhttps://wisdomhatch.substack.com/\n________________\n\ud83d\udc49 Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): https://wisdomhatch.com/courses/global-investing-community/\n________________\n\ud83d\udc49 I use Vested to invest in US Stocks. EXCLUSIVE $10 bonus on 1st Deposit if you sign up using this link:\nhttps://vested.app.link/akshat\n\n[DISCLAIMER: US Securities on Vested are offered through VF Securities Inc.. This post is in partnership with and sponsored by Vested. Creator may also hold shares in Vested]\n________________\n\ud83d\udc49 Get daily stock market updates: (only at 179/month):\nhttps://www.youtube.com/channel/UCqW8jxh4tH1Z1sWPbkGWL4g/join\n______________\nUday Kotak recently made a tweet that India's stock market has given a much higher growth than China's. Is it a positive indicator for india's economy [and for retail investors]\n\nI talk about it in detail in this video. Watch till the end.\n\nPLEASE NOTE: THIS IS NOT AN INVESTMENT ADVICE. PLEASE DO YOUR OWN DUE DILIGENCE\n****\nLinkedin\u25bahttps://www.linkedin.com/in/akshatshrivastavainsead/\nTwitter\u25bahttps://twitter.com/Akshat_World\nInstagram\u25ba https://www.instagram.com/akshat.world/\n***********************\nAttributions:\nStock videos from Pixabay and Pexels\nLogos: Wikipedia Commons",
+   "handle": "akshatzayn",
+   "id": "pU9L9LXgkdo",
+   "published": "2026-12-12T15:07:43+00:00",
+   "title": "India's Economy Reality (explained in 5 simple charts..) | Akshat Shrivastava"
+  }
+ },
  "processed": {
   "-7kAixdHbc4": {
    "date": "2026-11-04",
@@ -97,6 +108,10 @@
   "19Gj36l3Nak": {
    "date": "2026-11-06",
    "status": "seeded"
+  },
+  "1AUVRy3kaXc": {
+   "date": "2026-12-12",
+   "status": "short_skipped"
   },
   "1NH1I-tkPHs": {
    "date": "2026-11-27",
@@ -310,6 +325,11 @@
    "date": "2026-12-11",
    "status": "short_skipped"
   },
+  "76u8FxoeZv8": {
+   "date": "2026-12-12",
+   "status": "done",
+   "type": "guest_podcast"
+  },
   "7Ksuppm0F08": {
    "date": "2026-11-05",
    "status": "seeded"
@@ -384,6 +404,11 @@
   "8rTB1Ey-gMQ": {
    "date": "2026-11-09",
    "status": "seeded"
+  },
+  "8x0esIYviWs": {
+   "date": "2026-12-12",
+   "status": "done",
+   "type": "guest_podcast"
   },
   "9RIfifgg1Kk": {
    "date": "2026-12-11",
@@ -625,6 +650,10 @@
    "date": "2026-11-23",
    "status": "short_skipped"
   },
+  "HmJDQHg6O_s": {
+   "date": "2026-12-12",
+   "status": "short_skipped"
+  },
   "HudE6HdlGnE": {
    "date": "2026-12-04",
    "status": "done",
@@ -700,6 +729,10 @@
    "date": "2026-11-25",
    "status": "done",
    "type": "event_coverage"
+  },
+  "JhXifeIVL0g": {
+   "date": "2026-12-12",
+   "status": "short_skipped"
   },
   "JtTvrLIpxxE": {
    "date": "2026-11-04",
@@ -784,6 +817,10 @@
   },
   "N5gAHKV3HOM": {
    "date": "2026-12-09",
+   "status": "one_line"
+  },
+  "NNAB70cIusc": {
+   "date": "2026-12-12",
    "status": "one_line"
   },
   "NXpepciF5-A": {
@@ -908,6 +945,10 @@
   "Rcda9Mk8E40": {
    "date": "2026-10-27",
    "status": "seeded"
+  },
+  "Rmy4vFbKzXo": {
+   "date": "2026-12-12",
+   "status": "short_skipped"
   },
   "RsZJpFgQe90": {
    "date": "2026-10-31",
@@ -1359,6 +1400,10 @@
    "date": "2026-11-14",
    "status": "seeded"
   },
+  "iGlROawWpV8": {
+   "date": "2026-12-12",
+   "status": "short_skipped"
+  },
   "iOWxzgZKIgM": {
    "date": "2026-11-06",
    "status": "seeded"
@@ -1499,6 +1544,10 @@
    "date": "2026-11-11",
    "status": "seeded"
   },
+  "mCMNJoh440U": {
+   "date": "2026-12-12",
+   "status": "short_skipped"
+  },
   "mNl1-fWMUCw": {
    "date": "2026-11-07",
    "status": "seeded"
@@ -1515,6 +1564,10 @@
   "mgnhfWQ83aI": {
    "date": "2026-11-10",
    "status": "seeded"
+  },
+  "mgt5KA7MVhU": {
+   "date": "2026-12-12",
+   "status": "one_line"
   },
   "mkSePlEc4SA": {
    "date": "2026-08-16",
