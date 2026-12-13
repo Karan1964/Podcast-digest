@@ -1,7 +1,5 @@
 {
- "attempts": {
-  "pU9L9LXgkdo": 1
- },
+ "attempts": {},
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
   "anantladhaofficial": "UCWHCXSKASuSzao_pplQ7SPw",
@@ -29,16 +27,7 @@
   "thebroadview"
  ],
  "initialised": true,
- "pending": {
-  "pU9L9LXgkdo": {
-   "channel_name": "Akshat Shrivastava",
-   "description": "\ud83d\udc49 I write about Global Insights and wealth building opportunities for NRIs:\nhttps://wisdomhatch.substack.com/\n________________\n\ud83d\udc49 Join Wisdom Hatch Global Investing Community. And, Invest with Akshat (track every trade): https://wisdomhatch.com/courses/global-investing-community/\n________________\n\ud83d\udc49 I use Vested to invest in US Stocks. EXCLUSIVE $10 bonus on 1st Deposit if you sign up using this link:\nhttps://vested.app.link/akshat\n\n[DISCLAIMER: US Securities on Vested are offered through VF Securities Inc.. This post is in partnership with and sponsored by Vested. Creator may also hold shares in Vested]\n________________\n\ud83d\udc49 Get daily stock market updates: (only at 179/month):\nhttps://www.youtube.com/channel/UCqW8jxh4tH1Z1sWPbkGWL4g/join\n______________\nUday Kotak recently made a tweet that India's stock market has given a much higher growth than China's. Is it a positive indicator for india's economy [and for retail investors]\n\nI talk about it in detail in this video. Watch till the end.\n\nPLEASE NOTE: THIS IS NOT AN INVESTMENT ADVICE. PLEASE DO YOUR OWN DUE DILIGENCE\n****\nLinkedin\u25bahttps://www.linkedin.com/in/akshatshrivastavainsead/\nTwitter\u25bahttps://twitter.com/Akshat_World\nInstagram\u25ba https://www.instagram.com/akshat.world/\n***********************\nAttributions:\nStock videos from Pixabay and Pexels\nLogos: Wikipedia Commons",
-   "handle": "akshatzayn",
-   "id": "pU9L9LXgkdo",
-   "published": "2026-12-12T15:07:43+00:00",
-   "title": "India's Economy Reality (explained in 5 simple charts..) | Akshat Shrivastava"
-  }
- },
+ "pending": {},
  "processed": {
   "-7kAixdHbc4": {
    "date": "2026-11-04",
@@ -232,6 +221,10 @@
   },
   "4iQFqfo8z-4": {
    "date": "2026-12-08",
+   "status": "short_skipped"
+  },
+  "4nC60Hf3D_g": {
+   "date": "2026-12-13",
    "status": "short_skipped"
   },
   "4q0UBHY7SAc": {
@@ -501,6 +494,10 @@
   "Bnbq1-9r3w4": {
    "date": "2026-10-01",
    "status": "seeded"
+  },
+  "C1-rOPUdMgk": {
+   "date": "2026-12-13",
+   "status": "short_skipped"
   },
   "C4vQZU3ScMo": {
    "date": "2026-12-03",
@@ -892,6 +889,10 @@
    "date": "2026-09-07",
    "status": "seeded"
   },
+  "Q26bgE2LUvM": {
+   "date": "2026-12-13",
+   "status": "one_line"
+  },
   "Q9CxvEccJZU": {
    "date": "2026-11-23",
    "status": "short_skipped"
@@ -966,6 +967,10 @@
    "date": "2026-11-12",
    "status": "seeded"
   },
+  "S1Hogdor-rc": {
+   "date": "2026-12-13",
+   "status": "short_skipped"
+  },
   "S5FolsAjY4o": {
    "date": "2026-12-11",
    "status": "done",
@@ -1033,6 +1038,10 @@
    "date": "2026-11-26",
    "status": "done",
    "type": "guest_podcast"
+  },
+  "VjDYj8GB530": {
+   "date": "2026-12-13",
+   "status": "short_skipped"
   },
   "VjFqkOTl9-M": {
    "date": "2026-12-04",
@@ -1212,6 +1221,11 @@
    "date": "2026-11-25",
    "status": "short_skipped"
   },
+  "a3i1aT6pzHc": {
+   "date": "2026-12-13",
+   "status": "done",
+   "type": "framework_education"
+  },
   "aD96gvuv_uA": {
    "date": "2026-11-18",
    "status": "done",
@@ -1302,6 +1316,10 @@
   },
   "es6kGuJY7B0": {
    "date": "2026-11-14",
+   "status": "short_skipped"
+  },
+  "ewrnjts2ZWU": {
+   "date": "2026-12-13",
    "status": "short_skipped"
   },
   "f0cBwpoim88": {
@@ -1620,6 +1638,11 @@
   "pOaIJqqIB3M": {
    "date": "2026-12-05",
    "status": "short_skipped"
+  },
+  "pU9L9LXgkdo": {
+   "date": "2026-12-13",
+   "status": "done",
+   "type": "market_outlook"
   },
   "peXVWQReT1M": {
    "date": "2026-11-18",
