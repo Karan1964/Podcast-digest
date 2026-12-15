@@ -41,6 +41,11 @@
    "date": "2026-11-11",
    "status": "seeded"
   },
+  "-BWk-KWLLsc": {
+   "date": "2026-12-15",
+   "status": "done",
+   "type": "stock_analysis"
+  },
   "-Dc0ikax82E": {
    "date": "2026-11-28",
    "status": "short_skipped"
@@ -843,6 +848,11 @@
    "date": "2026-12-09",
    "status": "one_line"
   },
+  "NHj0ZJ5WidM": {
+   "date": "2026-12-15",
+   "status": "done",
+   "type": "guest_podcast"
+  },
   "NNAB70cIusc": {
    "date": "2026-12-12",
    "status": "one_line"
@@ -1074,6 +1084,10 @@
    "date": "2026-12-04",
    "status": "short_skipped"
   },
+  "Vk5WC8J6KxI": {
+   "date": "2026-12-15",
+   "status": "short_skipped"
+  },
   "Vn66tSkXstQ": {
    "date": "2026-11-25",
    "status": "short_skipped"
@@ -1181,6 +1195,11 @@
   "YYqDaTCxcfU": {
    "date": "2026-11-23",
    "status": "short_skipped"
+  },
+  "YjLpLzmpoe8": {
+   "date": "2026-12-15",
+   "status": "done",
+   "type": "market_outlook"
   },
   "YritBQpD_Ao": {
    "date": "2026-11-16",
@@ -1307,6 +1326,14 @@
    "date": "2026-12-11",
    "status": "done",
    "type": "market_outlook"
+  },
+  "ceAIrPGCT84": {
+   "date": "2026-12-15",
+   "status": "short_skipped"
+  },
+  "cj8MqRlIxHk": {
+   "date": "2026-12-15",
+   "status": "short_skipped"
   },
   "cq3igD6rb5U": {
    "date": "2026-10-31",
@@ -1689,6 +1716,11 @@
   "owYSGnjRJPQ": {
    "date": "2026-12-01",
    "status": "short_skipped"
+  },
+  "pCKmDVNeeFQ": {
+   "date": "2026-12-15",
+   "status": "done",
+   "type": "stock_analysis"
   },
   "pN-lKatXTv0": {
    "date": "2026-11-07",
