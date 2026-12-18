@@ -29,6 +29,11 @@
  "initialised": true,
  "pending": {},
  "processed": {
+  "-0mJp9RtrlU": {
+   "date": "2026-12-18",
+   "status": "done",
+   "type": "guest_podcast"
+  },
   "-7kAixdHbc4": {
    "date": "2026-11-04",
    "status": "seeded"
@@ -48,6 +53,10 @@
   },
   "-Dc0ikax82E": {
    "date": "2026-11-28",
+   "status": "short_skipped"
+  },
+  "-Ga-CbpelOI": {
+   "date": "2026-12-18",
    "status": "short_skipped"
   },
   "-Gps5TZWcAU": {
@@ -217,6 +226,10 @@
   "3svGEjksjyU": {
    "date": "2026-11-02",
    "status": "seeded"
+  },
+  "3zWcItDOZuU": {
+   "date": "2026-12-18",
+   "status": "short_skipped"
   },
   "44ihtPA5nYk": {
    "date": "2026-12-11",
@@ -460,6 +473,11 @@
    "date": "2026-11-09",
    "status": "seeded"
   },
+  "9fIrHtAxwpA": {
+   "date": "2026-12-18",
+   "status": "done",
+   "type": "ipo_analysis"
+  },
   "9kj-WKFd9MY": {
    "date": "2026-11-15",
    "status": "done",
@@ -526,6 +544,10 @@
   },
   "BJW-4tuCn2o": {
    "date": "2026-11-14",
+   "status": "short_skipped"
+  },
+  "BJYKXR2oTng": {
+   "date": "2026-12-18",
    "status": "short_skipped"
   },
   "BSB19F6yra4": {
@@ -667,6 +689,10 @@
   },
   "GN8yqHPJeaI": {
    "date": "2026-11-25",
+   "status": "short_skipped"
+  },
+  "GZeorcOzKWg": {
+   "date": "2026-12-18",
    "status": "short_skipped"
   },
   "HIdaO553UMA": {
@@ -1539,6 +1565,11 @@
    "date": "2026-12-08",
    "status": "short_skipped"
   },
+  "hsH--Ss3wqg": {
+   "date": "2026-12-18",
+   "status": "done",
+   "type": "market_outlook"
+  },
   "hwaYECAi_1g": {
    "date": "2026-10-22",
    "status": "seeded"
@@ -1587,6 +1618,11 @@
   "jOFx_wy-LVA": {
    "date": "2026-12-06",
    "status": "short_skipped"
+  },
+  "jQhZw_AV8fs": {
+   "date": "2026-12-18",
+   "status": "done",
+   "type": "guest_podcast"
   },
   "jRj_toi477k": {
    "date": "2026-12-10",
@@ -1676,6 +1712,10 @@
    "date": "2026-11-28",
    "status": "short_skipped"
   },
+  "lip3kQpwD3s": {
+   "date": "2026-12-18",
+   "status": "short_skipped"
+  },
   "lk23uKN4dlI": {
    "date": "2026-12-06",
    "status": "done",
@@ -1731,6 +1771,11 @@
   "mnS7htOzzQw": {
    "date": "2026-11-25",
    "status": "one_line"
+  },
+  "n1qdaNNh_Pg": {
+   "date": "2026-12-18",
+   "status": "done",
+   "type": "guest_podcast"
   },
   "n22YvbISGg0": {
    "date": "2026-11-17",
@@ -1931,6 +1976,10 @@
   },
   "tvJlhRHUWzk": {
    "date": "2026-12-10",
+   "status": "short_skipped"
+  },
+  "tvaVhKhNnJ8": {
+   "date": "2026-12-18",
    "status": "short_skipped"
   },
   "tyAcV4VfwkU": {
