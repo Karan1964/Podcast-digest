@@ -215,6 +215,10 @@
    "status": "done",
    "type": "market_outlook"
   },
+  "3ZWUs3JWLbw": {
+   "date": "2026-12-19",
+   "status": "short_skipped"
+  },
   "3b43ccysIF8": {
    "date": "2026-12-17",
    "status": "short_skipped"
@@ -1064,6 +1068,10 @@
    "date": "2026-12-01",
    "status": "short_skipped"
   },
+  "RwSV7w8HMQI": {
+   "date": "2026-12-19",
+   "status": "short_skipped"
+  },
   "Rx5Qob1Svso": {
    "date": "2026-11-03",
    "status": "seeded"
@@ -1100,6 +1108,11 @@
   "Sdc-tRTgCxg": {
    "date": "2026-12-03",
    "status": "one_line"
+  },
+  "SfTLYX_boOc": {
+   "date": "2026-12-19",
+   "status": "done",
+   "type": "framework_education"
   },
   "T-pPu2b_mjA": {
    "date": "2026-11-18",
@@ -1147,6 +1160,10 @@
    "date": "2026-11-26",
    "status": "done",
    "type": "guest_podcast"
+  },
+  "VKJ5PpoH-94": {
+   "date": "2026-12-19",
+   "status": "short_skipped"
   },
   "VjDYj8GB530": {
    "date": "2026-12-13",
