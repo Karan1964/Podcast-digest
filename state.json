@@ -1,5 +1,7 @@
 {
- "attempts": {},
+ "attempts": {
+  "tRsu3KOqwZ4": 1
+ },
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
   "anantladhaofficial": "UCWHCXSKASuSzao_pplQ7SPw",
@@ -27,7 +29,16 @@
   "thebroadview"
  ],
  "initialised": true,
- "pending": {},
+ "pending": {
+  "tRsu3KOqwZ4": {
+   "channel_name": "CA Rachana Ranade",
+   "description": "\u2714\ufe0fFundamental & Technical Analysis Course: https://www.rachanaranade.in/products/60c0dde6-1eea-4e59-8daf-e85522603dfd\n--------------------------------------------------------------------------------------------------------------\n\u2714\ufe0f Learn Stock Market in Simple Language: https://www.rachanaranade.in/products\nFor any queries drop a WhatsApp message on +91 97635 04342\n--------------------------------------------------------------------------------------------------------------\n\u2714\ufe0fTo open a free demat account click here: https://link.rachanaranade.com/Zerodha\n\u2714\ufe0f All Social Media Handles: https://linktr.ee/RachanaRanade\n--------------------------------------------------------------------------------------------------------------\nSpam-free Health/Term Insurance - https://ditto.sh/ty8y6t\n____________________________________________________________________\nIn this IPO summary, we take a closer look at Sagar Defence Engineering Limited, an Indian deep-tech company operating in the autonomous and unmanned systems industry. We explore its business model, product portfolio across maritime, underwater, aerial and land systems, proprietary GENISYS autonomy platform, order book and financial performance. We also examine the industry's growth prospects, peer comparison, key risks, valuation and objects of the offer. Understand how Sagar Defence is positioning in the evolving landscape of autonomous defence technologies.\n\nTime Stamp\n00:00 - Business Overview \n05:45 - Revenue Bifurcation \n07:01 - Industry Analysis \n08:00 - Financials & KPI\n09:02 - Peers & Valuation\n12:27 - Key risks & IPO Details\n\n\n#CARachanaRanade #ShareMarket #IPO #sagardefence #finance",
+   "handle": "carachanaranade",
+   "id": "tRsu3KOqwZ4",
+   "published": "2026-12-22T13:43:40+00:00",
+   "title": "Sagar Defence Engineering Ltd. IPO | Key Things You Need to Know | CA Rachana Ranade"
+  }
+ },
  "processed": {
   "-0e7WZvLVtw": {
    "date": "2026-12-21",
@@ -385,6 +396,11 @@
    "date": "2026-11-22",
    "status": "short_skipped"
   },
+  "6TlPkaMzIIo": {
+   "date": "2026-12-23",
+   "status": "done",
+   "type": "guest_podcast"
+  },
   "6VC6tiS5JX8": {
    "date": "2026-12-03",
    "status": "short_skipped"
@@ -490,6 +506,10 @@
    "date": "2026-12-12",
    "status": "done",
    "type": "guest_podcast"
+  },
+  "954dz4OHu1o": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
   },
   "9RIfifgg1Kk": {
    "date": "2026-12-11",
@@ -609,6 +629,10 @@
    "date": "2026-12-03",
    "status": "short_skipped"
   },
+  "CYL6OgxkrPE": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
+  },
   "ChjVdkxkyB0": {
    "date": "2026-11-18",
    "status": "short_skipped"
@@ -659,6 +683,10 @@
    "status": "done",
    "type": "guest_podcast"
   },
+  "Dp4qFg3phQc": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
+  },
   "DuanBQfOiB8": {
    "date": "2026-12-10",
    "status": "short_skipped"
@@ -704,6 +732,10 @@
   "Ex4x0qvOqAM": {
    "date": "2026-09-02",
    "status": "seeded"
+  },
+  "F0vWFAIeEQ0": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
   },
   "F8kkAKbfdqQ": {
    "date": "2026-12-22",
@@ -1211,6 +1243,10 @@
    "status": "done",
    "type": "framework_education"
   },
+  "SriIdGbyfuU": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
+  },
   "T-pPu2b_mjA": {
    "date": "2026-11-18",
    "status": "short_skipped"
@@ -1547,6 +1583,11 @@
    "status": "done",
    "type": "market_outlook"
   },
+  "cAl14yrbfcs": {
+   "date": "2026-12-23",
+   "status": "done",
+   "type": "ipo_analysis"
+  },
   "ceAIrPGCT84": {
    "date": "2026-12-15",
    "status": "short_skipped"
@@ -1691,6 +1732,10 @@
   "hEot0Z0Z5As": {
    "date": "2026-09-10",
    "status": "seeded"
+  },
+  "hItK-55eKaY": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
   },
   "hJWcx4iIUZU": {
    "date": "2026-11-16",
@@ -2225,6 +2270,10 @@
   "vOsIHzZnEmk": {
    "date": "2026-08-23",
    "status": "seeded"
+  },
+  "w1NGXJjoMJU": {
+   "date": "2026-12-23",
+   "status": "short_skipped"
   },
   "w35anwitE8o": {
    "date": "2026-11-28",
