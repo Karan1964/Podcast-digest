@@ -1,5 +1,5 @@
 {
-  "_note": "Add or remove channels by handle. channel_id is optional; the bot looks it up and caches it in state.json.",
+  "_note": "Add or remove channels by handle. channel_id is optional; the bot looks it up and caches it in state.json. Set \"shorts\": true for a channel that posts its real content as Shorts (they are skipped otherwise).",
   "channels": [
     {
       "handle": "kushallodha548",
@@ -44,6 +44,37 @@
     {
       "handle": "thebroadview",
       "name": "The Broadview"
+    },
+    {
+      "handle": "bandhanmutual",
+      "name": "Bandhan Mutual Fund",
+      "channel_id": "UCzQi6If9UOc7T_PSZoRFvjA"
+    },
+    {
+      "handle": "quantmutual",
+      "name": "quant Mutual Fund",
+      "channel_id": "UCIQFP9_y2_L0TVukm5P46mg"
+    },
+    {
+      "handle": "HeliosMutualFund",
+      "name": "Helios Mutual Fund",
+      "channel_id": "UC4Q7MM68v86z0b2wz717oRg"
+    },
+    {
+      "handle": "abakkusinvest",
+      "name": "Abakkus Asset Manager",
+      "channel_id": "UCtTkoliJwlO8H6fArw7qIBA"
+    },
+    {
+      "handle": "abakkusmf",
+      "name": "Abakkus Mutual Fund",
+      "channel_id": "UCYQ3Sf1_wEcSg4x8-yY5vnw"
+    },
+    {
+      "handle": "oldbridgemutualfund",
+      "name": "Old Bridge Mutual Fund",
+      "channel_id": "UCLZzyJvPiQBUFjldxtilE1w",
+      "shorts": true
     }
   ]
 }

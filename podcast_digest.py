@@ -314,7 +314,8 @@ Types:
 - framework_education: teaches an investing framework, method, checklist or concept (valuation, screening, reading financials)
 - market_outlook: views on the market, sectors or themes, without a guest
 - personal_finance: tax, insurance, credit cards, loans, salary, retirement planning, mutual fund basics, budgeting, real estate, gold as personal savings
-- other: promos, channel updates, unrelated topics
+- other: promos, channel updates, festival greetings, unrelated topics, and a fund house presenting its own fund or NFO
+  (but its market outlook, sector insight, portfolio update or investor con call is market_outlook)
 
 If a video mixes stock-market content with personal finance, pick the stock-market type.
 Return one entry per video id, with a one-line description of what it covers.
@@ -1001,6 +1002,7 @@ def main() -> int:
 
     # Filter Shorts, livestreams, premieres not yet aired
     candidates = []
+    shorts_ok = {ch["handle"] for ch in channels if ch.get("shorts")}
     for v in new:
         short = is_short(v["id"])
         info = video_info(v["id"])
@@ -1011,7 +1013,7 @@ def main() -> int:
         if info["live"]:
             processed[v["id"]] = {"date": today, "status": "live_skipped"}
             continue
-        if short or (v["seconds"] is not None and v["seconds"] < MIN_SECONDS):
+        if v["handle"] not in shorts_ok and (short or (v["seconds"] is not None and v["seconds"] < MIN_SECONDS)):
             processed[v["id"]] = {"date": today, "status": "short_skipped"}
             continue
         candidates.append(v)
