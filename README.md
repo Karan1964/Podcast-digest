@@ -15,6 +15,12 @@ and the full transcript as a file. Personal-finance videos get a one-line mentio
 2. **Actions** tab → Podcast Digest → Run workflow (first run looks back 48 hours).
 3. After that it runs daily at about 7:37 AM IST.
 
+## Link to the Idea Inbox (optional)
+
+Add a secret `IDEAS_REPO_TOKEN`: a fine-grained GitHub token with access to **only** the private
+`25CR-Screener-BOT` repo and one permission, **Contents: Read and write**. Each stock's view is then saved
+there in `podcast_log/`. Without the secret, nothing changes.
+
 ## Change channels
 
 Edit `channels.json`: add or remove `{"handle": "...", "name": "..."}`.
@@ -30,5 +36,5 @@ Edit `channels.json`: add or remove `{"handle": "...", "name": "..."}`.
 ## Safety (public repo)
 
 - Runs only on schedule or manual trigger; no pull-request triggers.
-- Logs show only counts, video IDs and titles. Summaries go only to Telegram.
+- Logs show only counts, video IDs and titles. Summaries go only to Telegram, and stock views to a private repo.
 - `state.json` holds only public video IDs and channel IDs.
