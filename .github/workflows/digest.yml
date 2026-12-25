@@ -43,6 +43,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.PODCAST_TELEGRAM_BOT_TOKEN || secrets.PODCAST_TELEGRAM_TOKEN || secrets.PODCAST_TELEGRAM_BOT || secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID || secrets.TELEGRAM_CHAT }}
+          IDEAS_REPO_TOKEN: ${{ secrets.IDEAS_REPO_TOKEN }}
           TEST_LATEST: ${{ (github.event.inputs.mode == 'latest_per_channel' || (github.event_name == 'push' && contains(github.event.head_commit.message, '[latest]'))) && '1' || '' }}
         run: python podcast_digest.py
 

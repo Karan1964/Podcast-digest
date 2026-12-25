@@ -13,12 +13,17 @@ Daily run:
   5. Send each digest to Telegram (split into parts if long) plus the
      transcript as a .txt file.
 
+  6. Save each stock's view (who said what, bullish or bearish, why) to the
+     PRIVATE screener repo, where the Sunday Idea Inbox reads it. Off until
+     the IDEAS_REPO_TOKEN secret exists.
+
 Public-repo safety: logs print only counts, video IDs and titles (public data).
 Never print summaries, transcripts, keys or API responses.
 """
 
 from __future__ import annotations
 
+import base64
 import html
 import io
 import json
@@ -48,6 +53,8 @@ STATE_FILE = ROOT / "state.json"
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
+IDEAS_REPO_TOKEN = os.environ.get("IDEAS_REPO_TOKEN", "")
+IDEAS_REPO = "Karan1964/25CR-Screener-BOT"
 
 # Model chains: first model that works wins; a model whose daily quota is
 # used up is skipped for the rest of the run.
@@ -855,6 +862,57 @@ def tg_send_file(filename: str, content: str, caption: str) -> None:
 # ----------------------------------------------------------------------------
 # Main
 # ----------------------------------------------------------------------------
+# ----------------------------------------------------------------------------
+# Stock views for the Idea Inbox (private repo)
+# ----------------------------------------------------------------------------
+def stock_views(video: dict, digest: Digest) -> list[dict]:
+    return [{"name": s.name, "nse_symbol": s.nse_symbol.strip().upper(), "stance": s.stance.strip().title(),
+             "reason": s.thesis.strip(), "details": s.details[:6], "said_by": s.said_by, "timestamp": s.timestamp}
+            for s in digest.stocks]
+
+
+def save_views(video: dict, digest: Digest, today: str) -> str:
+    """Add one video to podcast_log/<date>.json in the private repo. Returns '' or a reason it failed.
+    Nothing from the response or the views is logged: this repo's logs are public."""
+    if not IDEAS_REPO_TOKEN or not digest.stocks:
+        return ""
+    url = f"https://api.github.com/repos/{IDEAS_REPO}/contents/podcast_log/{today}.json"
+    head = {"Authorization": f"Bearer {IDEAS_REPO_TOKEN}", "Accept": "application/vnd.github+json"}
+    entry = {"video_id": video["id"], "title": video["title"], "channel": video["channel_name"],
+             "published": video["published"][:10], "type": digest.content_type, "speakers": digest.speakers,
+             "stocks": stock_views(video, digest)}
+    why = ""
+    for attempt in range(4):
+        try:
+            r = requests.get(url, headers=head, timeout=30)
+            if r.status_code == 200:
+                day, sha = json.loads(base64.b64decode(r.json()["content"])), r.json()["sha"]
+            elif r.status_code == 404:      # no file yet today (or the token cannot see the repo: the PUT tells)
+                day, sha = [], None
+            else:
+                why = f"HTTP {r.status_code} reading the private repo"
+                if r.status_code in (401, 403):
+                    break
+                time.sleep(5)
+                continue
+            day = [v for v in day if v["video_id"] != video["id"]] + [entry]
+            body = {"message": f"Podcast views {today}", "branch": "main",
+                    "content": base64.b64encode(json.dumps(day, indent=1, ensure_ascii=False).encode()).decode()}
+            if sha:
+                body["sha"] = sha
+            r = requests.put(url, headers=head, json=body, timeout=30)
+            if r.status_code in (200, 201):
+                return ""
+            why = f"HTTP {r.status_code} writing to the private repo"
+            if r.status_code in (401, 403, 404):      # expired token or missing permission: retrying won't help
+                break
+        except (requests.RequestException, ValueError, KeyError) as e:
+            why = type(e).__name__
+        time.sleep(3 * (attempt + 1))                 # 409: another bot committed in between
+    log(f"  stock views not saved for {video['id']}: {why}")
+    return why
+
+
 def discover(state: dict, channels: list[dict]) -> list[dict]:
     processed = state.setdefault("processed", {})
     first_run = not processed and not state.get("initialised")
@@ -991,6 +1049,7 @@ def main() -> int:
     done, queued, failed, check_added = 0, 0, [], 0
     quota_out = False
     reasons: list[tuple[dict, str]] = []
+    unsaved: list[str] = []
     pending = state.setdefault("pending", {})
 
     def queue(v: dict) -> None:
@@ -1019,6 +1078,9 @@ def main() -> int:
             tg_send_file(f"{v['handle']}_{v['id']}_transcript.txt",
                          f"{v['title']}\nhttps://youtu.be/{v['id']}\n\n{transcript}",
                          "Full transcript")
+            why = save_views(v, digest, today)
+            if why:
+                unsaved.append(why)
             processed[v["id"]] = {"date": today, "status": "done", "type": digest.content_type}
             attempts.pop(v["id"], None)
             pending.pop(v["id"], None)
@@ -1050,6 +1112,9 @@ def main() -> int:
     for v, why in reasons:
         notes.append(f'Queued for next run: <a href="https://youtu.be/{v["id"]}">{esc(v["title"])}</a> '
                      f"({esc(v['channel_name'])}) - {esc(why)}")
+    if unsaved:
+        notes.append(f"Stock views from {len(unsaved)} video(s) did not reach the Idea Inbox: {esc(unsaved[-1])}. "
+                     "If this repeats, renew the IDEAS_REPO_TOKEN secret.")
     if QUOTA_HITS:
         notes.append("Limits hit: " + esc("; ".join(dict.fromkeys(QUOTA_HITS))))
     for v in failed:
