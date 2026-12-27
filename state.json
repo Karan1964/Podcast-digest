@@ -150,6 +150,10 @@
    "date": "2026-10-17",
    "status": "seeded"
   },
+  "0SJl0_TQam4": {
+   "date": "2026-12-27",
+   "status": "short_skipped"
+  },
   "0V8qbbD0jCQ": {
    "date": "2026-11-14",
    "status": "short_skipped"
@@ -1023,6 +1027,10 @@
    "date": "2026-09-13",
    "status": "seeded"
   },
+  "IHIsqbQl2VU": {
+   "date": "2026-12-27",
+   "status": "short_skipped"
+  },
   "ILNXHil-LTc": {
    "date": "2026-11-24",
    "status": "short_skipped"
@@ -1326,6 +1334,11 @@
    "date": "2026-09-07",
    "status": "seeded"
   },
+  "PxB1oAGgoFo": {
+   "date": "2026-12-27",
+   "status": "done",
+   "type": "guest_podcast"
+  },
   "Q26bgE2LUvM": {
    "date": "2026-12-13",
    "status": "one_line"
@@ -1358,6 +1371,11 @@
   "Qpi5Jie-Rpg": {
    "date": "2026-12-04",
    "status": "seeded"
+  },
+  "R0XXpiNaiSc": {
+   "date": "2026-12-27",
+   "status": "done",
+   "type": "ipo_analysis"
   },
   "R2Foe161dBU": {
    "date": "2026-12-21",
@@ -1435,6 +1453,11 @@
   "S1Hogdor-rc": {
    "date": "2026-12-13",
    "status": "short_skipped"
+  },
+  "S4CUKFcFKQo": {
+   "date": "2026-12-27",
+   "status": "done",
+   "type": "framework_education"
   },
   "S5FolsAjY4o": {
    "date": "2026-12-11",
@@ -1688,6 +1711,11 @@
   "Y1tztrLx5uc": {
    "date": "2026-09-27",
    "status": "seeded"
+  },
+  "Y6JlMRpAbO4": {
+   "date": "2026-12-27",
+   "status": "done",
+   "type": "framework_education"
   },
   "YCFFylEhXGA": {
    "date": "2026-12-04",
@@ -2455,6 +2483,10 @@
   "pXfEFj8Ag_k": {
    "date": "2026-09-01",
    "status": "seeded"
+  },
+  "paXYDoJPAec": {
+   "date": "2026-12-27",
+   "status": "short_skipped"
   },
   "peXVWQReT1M": {
    "date": "2026-11-18",
