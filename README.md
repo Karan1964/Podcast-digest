@@ -27,10 +27,10 @@ Edit `channels.json`: add or remove `{"handle": "...", "name": "..."}`.
 
 ## Free-tier design
 
-- Transcription and the completeness check use Flash-Lite (about 500 requests a day free),
+- Transcription uses Flash-Lite (about 500 requests a day free),
   20-minute chunks at low video resolution, 40 seconds apart (tokens-per-minute limit).
-- Extraction uses Flash (about 20 requests a day free), one call per video,
-  with fallback models if one is out of quota.
+- Extraction starts on Gemini Helium and the completeness check on Gemini 3.8 Flash (about 20 requests
+  a day free on each smart model), one call each per video, falling back when one is out of quota.
 - At most 7 hours of video a day (the free limit is 8). Extra videos are queued for the next day.
 
 ## Safety (public repo)

@@ -57,14 +57,23 @@ IDEAS_REPO_TOKEN = os.environ.get("IDEAS_REPO_TOKEN", "")
 IDEAS_REPO = "Karan1964/25CR-Screener-BOT"
 
 # Model chains: first model that works wins; a model whose daily quota is
-# used up is skipped for the rest of the run.
+# used up is skipped for the rest of the run. Free tier (27 Dec 2026): 20 requests
+# a day on each smart model, 500 on each Flash-Lite. gemini-3.7-flash was dropped
+# because Google routes it to 3.8.
 SMART_MODELS = os.environ.get(
     "SMART_MODELS",
-    "gemini-3.8-flash,gemini-3.7-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite",
+    "gemini-helium,gemini-4-hydrogen,gemini-3.8-flash,gemini-3.6-flash,"
+    "gemini-3.5-flash-lite,gemini-3.1-flash-lite",
 ).split(",")
 LITE_MODELS = os.environ.get(
     "LITE_MODELS",
     "gemini-3.5-flash-lite,gemini-3.1-flash-lite",
+).split(",")
+
+# Completeness check: starts lower down so the extraction keeps the best models.
+CHECK_MODELS = os.environ.get(
+    "CHECK_MODELS",
+    "gemini-3.8-flash,gemini-3.6-flash,gemini-3.5-flash-lite,gemini-3.1-flash-lite",
 ).split(",")
 
 CHUNK_SECONDS = 20 * 60            # transcript chunk size
@@ -205,7 +214,7 @@ class EndOfVideo(Exception):
 
 _client: Optional[genai.Client] = None
 _dead_models: set[str] = set()
-CALLS = {"smart": 0, "lite": 0}
+CALLS = {"smart": 0, "check": 0, "lite": 0}
 
 
 def client() -> genai.Client:
@@ -611,7 +620,7 @@ def parse_digest(text: str) -> Digest:
 
 def ask_digest(chain: list[str], prompt: str, kind: str) -> Digest:
     """Ask each model in turn until one returns a usable digest."""
-    cfg = types.GenerateContentConfig(
+    base = types.GenerateContentConfig(
         response_mime_type="application/json", temperature=0.2,
         max_output_tokens=32768, thinking_config=_thinking_low())
     all_quota = True
@@ -620,6 +629,12 @@ def ask_digest(chain: list[str], prompt: str, kind: str) -> Digest:
         if model.strip() in _dead_models:
             continue
         try:
+            cfg = base
+            if model.strip().startswith(("gemini-helium", "gemini-4")):
+                # Gemini 4 models: no temperature, more thinking, and room for it
+                cfg = types.GenerateContentConfig(
+                    response_mime_type="application/json", max_output_tokens=65536,
+                    thinking_config=types.ThinkingConfig(thinking_level="medium"))
             resp = call_gemini([model], prompt + JSON_SHAPE, cfg, kind)
             return parse_digest(resp.text)
         except QuotaExhausted:
@@ -644,11 +659,11 @@ def extract(video: dict, ctype: str, transcript: str) -> tuple[Digest, int]:
     try:
         check_prompt = CHECK_PROMPT.format(
             notes=digest.model_dump_json(), transcript=transcript)
-        missed = ask_digest(LITE_MODELS, check_prompt, "lite")
+        missed = ask_digest(CHECK_MODELS, check_prompt, "check")
         if missed is not None:
             added = merge_missed(digest, missed)
     except QuotaExhausted:
-        log("  completeness check skipped (Flash-Lite daily quota used up)")
+        log("  completeness check skipped (daily quota used up)")
     except Exception as e:  # noqa: BLE001 - the check is a bonus, never fatal
         log(f"  completeness check skipped ({type(e).__name__})")
     return digest, added
