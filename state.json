@@ -1,5 +1,7 @@
 {
- "attempts": {},
+ "attempts": {
+  "SkIHWbW7DSw": 1
+ },
  "channel_ids": {
   "akshatzayn": "UCqW8jxh4tH1Z1sWPbkGWL4g",
   "anantladhaofficial": "UCWHCXSKASuSzao_pplQ7SPw",
@@ -33,7 +35,16 @@
   "oldbridgemutualfund"
  ],
  "initialised": true,
- "pending": {},
+ "pending": {
+  "SkIHWbW7DSw": {
+   "channel_name": "Kushal Lodha",
+   "description": "\u27a1 Recommend A Guest For Our Podcast Here - https://forms.gle/eotmhzWMx6KpJQH86\n\n\u27a1 The 9:15 Club - India\u2019s smartest young investors community: \nhttps://forms.gle/stVcwXY3CSTQJWAG6\n\n\u27a1 Join This Group To Be Invited To Future Offline KwK Events in Mumbai: https://chat.whatsapp.com/F3MbHDPwTwC11mnSuvVc1M?mode=gi_t\n\nAjay Joshi, founder of Ajay Joshi Chemicals, joins Kushal to break down how to read India's chemical sector, from commodity versus specialty economics to China dependence.\n\nWhat You'll Learn:\n\n1- Commodity vs Specialty: Commodities run thin margins, specialty chemicals earn far more.\n2- Patent Expiry Risk: Rivals rush in the moment a molecule's patent ends.\n3- Intent vs Content: Check past earnings call promises against actual results.\n\n\ud83d\udd14 Hit SUBSCRIBE and turn on notifications so you never miss a deep dive with India's sharpest investing minds!\n\n#KonversationWithKushal #AjayJoshi #AjayJoshiChemicals #ChemicalStocks #SpecialtyChemicals #ChinaPlusOne #StockMarketIndia #InvestingForBeginners #ConCallAnalysis #kushallodha \n\n\u27a1 Order my book 'Acing CA' here:\nhttps://www.amazon.in/dp/8195816886?ref_=cm_sw_r_cp_ud_dp_X13KX7DBZEK4FDZ2ATBX \n\n\u27a1 Order my book 'Unlocking Unicorn Secrets' here:\nhttps://www.amazon.in/dp/0143461605?ref_=cm_sw_r_cp_ud_dp_2N298HH57745310Z4TAM\n\nFollow Kushal Lodha on Social Media:\n\ud83d\udcdd  LinkedIn: https://in.linkedin.com/in/kushallodha548 \n \ud83d\udcf7 Instagram: https://www.instagram.com/kushallodha548/  \n\ud83d\udcf1 Twitter: https://twitter.com/kushallodha548  \n\nFollow guest on Social Media:\n\ud83d\udcdd  LinkedIn: https://www.linkedin.com/in/joshi-ajay/\n\ud83d\udcf1 Twitter: https://x.com/JoshiEien\n\nTimestamp:\n00:00:00 Intro\n00:01:28 Guest Introduction\n00:02:36 Commodity vs Specialty Chemicals\n00:04:58 Unit Economics: Commodity vs Specialty\n00:06:27 The Chemicals Value Chain\n00:07:14 Naphtha Based Value Chain\n00:10:42 Where to Invest in India\n00:12:53 How to Identify Good Chemical Companies\n00:13:21 What Is the Demand First Model\n00:16:04 Traditional vs Specialty Companies\n00:18:22 How ",
+   "handle": "kushallodha548",
+   "id": "SkIHWbW7DSw",
+   "published": "2026-12-29T14:27:28+00:00",
+   "title": "The Truth About India\u2019s Chemical Stocks Nobody Tells You | Kushal Lodha #425"
+  }
+ },
  "processed": {
   "-0e7WZvLVtw": {
    "date": "2026-12-21",
@@ -89,6 +100,10 @@
    "date": "2026-11-14",
    "status": "done",
    "type": "ipo_analysis"
+  },
+  "-KEjUYzfe_w": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
   },
   "-S_4UEvSj4o": {
    "date": "2026-12-07",
@@ -229,6 +244,10 @@
    "date": "2026-09-23",
    "status": "seeded"
   },
+  "22AeEyA8WCk": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "2Bf_WHqMJLc": {
    "date": "2026-11-22",
    "status": "short_skipped"
@@ -314,6 +333,10 @@
   "3leqzscJ7UI": {
    "date": "2026-11-08",
    "status": "seeded"
+  },
+  "3q_yiw8b1jk": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
   },
   "3svGEjksjyU": {
    "date": "2026-11-02",
@@ -552,6 +575,10 @@
    "date": "2026-11-14",
    "status": "seeded"
   },
+  "7jnDdbYjq9U": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "7lcGHfaPBoY": {
    "date": "2026-11-26",
    "status": "short_skipped"
@@ -573,6 +600,10 @@
    "date": "2026-12-03",
    "status": "done",
    "type": "framework_education"
+  },
+  "8H9Ka-A0mL8": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
   },
   "8IVGtWlNd3M": {
    "date": "2026-11-16",
@@ -946,6 +977,10 @@
    "status": "done",
    "type": "market_outlook"
   },
+  "G6y6MDTcKMI": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "GB9rg0Kgvpc": {
    "date": "2026-12-09",
    "status": "failed"
@@ -1299,6 +1334,10 @@
    "date": "2026-11-07",
    "status": "seeded"
   },
+  "OVWd1AyAe7U": {
+   "date": "2026-12-30",
+   "status": "one_line"
+  },
   "OZM4QSzBT9A": {
    "date": "2026-08-09",
    "status": "seeded"
@@ -1385,6 +1424,10 @@
   },
   "QLl_NQvIScg": {
    "date": "2026-12-03",
+   "status": "short_skipped"
+  },
+  "QeA_T0baYIQ": {
+   "date": "2026-12-30",
    "status": "short_skipped"
   },
   "QhMyB21Shmg": {
@@ -1682,6 +1725,10 @@
    "status": "done",
    "type": "framework_education"
   },
+  "X0vmhpcaiZw": {
+   "date": "2026-12-30",
+   "status": "one_line"
+  },
   "X0yQK70Hod4": {
    "date": "2026-12-11",
    "status": "short_skipped"
@@ -1811,6 +1858,10 @@
    "date": "2026-12-01",
    "status": "short_skipped"
   },
+  "ZT9_cDgDWso": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "ZUl166LNO9k": {
    "date": "2026-12-05",
    "status": "short_skipped"
@@ -1865,6 +1916,10 @@
    "date": "2026-12-28",
    "status": "short_skipped"
   },
+  "_lGjNjdt0bY": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "_mveLHGCaeE": {
    "date": "2026-12-07",
    "status": "short_skipped"
@@ -1876,6 +1931,10 @@
   "_px-8qxm1AI": {
    "date": "2026-12-18",
    "status": "seeded"
+  },
+  "_rrngcpUoB8": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
   },
   "_vl7SCxAXXs": {
    "date": "2026-11-25",
@@ -2177,6 +2236,10 @@
    "date": "2026-11-17",
    "status": "short_skipped"
   },
+  "hcsvILLLy-Q": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "hoqNRAB6neQ": {
    "date": "2026-12-05",
    "status": "short_skipped"
@@ -2327,6 +2390,10 @@
    "date": "2026-11-15",
    "status": "short_skipped"
   },
+  "kvhWX0YXw5I": {
+   "date": "2026-12-30",
+   "status": "short_skipped"
+  },
   "kyrP33EhJOI": {
    "date": "2026-11-03",
    "status": "seeded"
@@ -2468,6 +2535,14 @@
   },
   "nrN6P-7E3S8": {
    "date": "2026-11-16",
+   "status": "short_skipped"
+  },
+  "nyvQsnD2yk8": {
+   "date": "2026-12-30",
+   "status": "one_line"
+  },
+  "oIbjRC45xyc": {
+   "date": "2026-12-30",
    "status": "short_skipped"
   },
   "oM_dGpjKgcM": {
@@ -2613,6 +2688,11 @@
   "rEL2hmDrIVQ": {
    "date": "2026-12-21",
    "status": "short_skipped"
+  },
+  "rKSdPRjtsyU": {
+   "date": "2026-12-30",
+   "status": "done",
+   "type": "market_outlook"
   },
   "r_nG6mIcVmg": {
    "date": "2026-12-01",
